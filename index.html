@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taquería El Sabores 1 Express | Tacos al pastor, alambres y costillas en Axochiapan, Morelos</title>
+<meta name="description" content="Tacos al pastor, alambres, tortas, sincronizadas y costillas en Axochiapan, Morelos. Arma tu pedido y envíalo por WhatsApp. Los meros meros de la región.">
+<meta name="theme-color" content="#1A0410">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Taquería El Sabores 1 Express">
+<meta property="og:title" content="Taquería El Sabores 1 Express · Los meros meros de la región">
+<meta property="og:description" content="Pastor al trompo, alambres a tu antojo, tortas, sincronizadas y costillas. Arma tu pedido y mándalo por WhatsApp.">
+<meta property="og:image" content="assets/logo.jpg">
+<meta property="og:image:alt" content="Logo de Taquería El Sabores 1 Express">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Taquería El Sabores 1 Express · Axochiapan, Morelos">
+<meta name="twitter:description" content="Tacos al pastor, alambres, tortas, sincronizadas y costillas. Pide por WhatsApp.">
+<meta name="twitter:image" content="assets/logo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400..800&family=Yellowtail&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+<noscript><style>.loader{display:none!important}</style></noscript>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Taquería El Sabores 1 Express",
+  "slogan": "Los meros meros de la región",
+  "image": "assets/logo.jpg",
+  "telephone": "+522212699710",
+  "servesCuisine": ["Mexicana", "Tacos"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Independencia 102, Col. del Carmen",
+    "addressLocality": "Axochiapan",
+    "addressRegion": "Morelos",
+    "addressCountry": "MX"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 18.4971193, "longitude": -98.7507641 },
+  "hasMap": "https://www.google.com/maps?q=18.4971193,-98.7507641",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "15:00", "closes": "00:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:00", "closes": "01:00" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Cuál es su horario?", "acceptedAnswer": { "@type": "Answer", "text": "De lunes a jueves de 3:00 p.m. a 12:30 a.m. y sábados y domingos de 8:00 a.m. a 1:00 a.m. Los viernes confírmalo por WhatsApp." } },
+    { "@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": { "@type": "Answer", "text": "En Av. Independencia 102, Col. del Carmen, entre Materiales Flores y la nueva 3B, en Axochiapan, Morelos." } },
+    { "@type": "Question", "name": "¿Puedo armar mi alambre?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Elige 3 carnes y 4 vegetales y lo terminamos con queso: $120 completo o $80 medio alambre." } },
+    { "@type": "Question", "name": "¿Cuánto cuesta el taco?", "acceptedAnswer": { "@type": "Answer", "text": "El taco de pastor cuesta $12; campechano, chuleta y chorizo $13; bistec y suadero $15. Agregar queso cuesta $5 más por taco." } },
+    { "@type": "Question", "name": "¿Tienen hamburguesas?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, Sabores Burger: clásica $65 con una carne y $85 doble; hawaiana $80 con una carne y $100 doble." } },
+    { "@type": "Question", "name": "¿Cómo hago mi pedido?", "acceptedAnswer": { "@type": "Answer", "text": "Arma tu pedido en la carta de esta página y envíalo por WhatsApp; el mensaje sale listo." } },
+    { "@type": "Question", "name": "¿Hacen entregas a domicilio?", "acceptedAnswer": { "@type": "Answer", "text": "Escríbenos por WhatsApp y te confirmamos cómo coordinar tu pedido." } }
+  ]
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Sprite de iconos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-dia" viewBox="0 0 24 24"><path d="M12 1 23 12 12 23 1 12z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.08.54 4.12 1.58 5.92L0 24l6.4-1.68a11.8 11.8 0 0 0 5.64 1.44h.01c6.54 0 11.84-5.3 11.84-11.84 0-3.16-1.23-6.13-3.37-8.44zM12.05 21.76h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.8 1 1.02-3.7-.24-.38a9.9 9.9 0 0 1-1.52-5.28c0-5.48 4.46-9.94 9.95-9.94 2.65 0 5.15 1.04 7.03 2.92a9.88 9.88 0 0 1 2.91 7.03c0 5.49-4.46 9.94-9.94 9.94zm5.45-7.44c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h3l2.4 11h10.2L21 7H7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17.5" cy="19.5" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- Cargador -->
+<div class="loader" id="loader" role="status" aria-label="Cargando la página">
+  <div class="ld-half ld-top"></div>
+  <div class="ld-half ld-bot"></div>
+  <div class="ld-core">
+    <div class="ld-mark">
+      <svg class="ld-rhombus" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+        <path class="ld-gold" d="M100 6 194 100 100 194 6 100Z" pathLength="100"/>
+        <path class="ld-red" d="M100 14 186 100 100 186 14 100Z" pathLength="100"/>
+      </svg>
+      <div class="ld-plate"><img src="assets/logo.jpg" width="900" height="604" alt="Logo de Taquería El Sabores 1 Express"></div>
+    </div>
+    <p class="ld-txt mono">Encendiendo la plancha <b id="ld-pct">0</b>%</p>
+    <div class="ld-bar" aria-hidden="true"><i id="ld-fill"></i></div>
+  </div>
+</div>
+
+<a class="skip" href="#manifiesto">Saltar al contenido</a>
+
+<!-- Encabezado -->
+<header class="site-header" id="top">
+  <div class="hd-in">
+    <a class="brand" href="#inicio" aria-label="Taquería El Sabores 1 Express, ir al inicio"><span class="plate"><img src="assets/logo.jpg" width="900" height="604" alt="Logo Taquería El Sabores 1 Express"></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#carta">Carta</a>
+      <a href="#alambre">Alambre</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#visitanos">Ubicación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="hd-right">
+      <p class="status" data-status><i class="dot" aria-hidden="true"></i><span data-status-text>Consultando horario…</span></p>
+      <a class="btn btn-wa btn-sm" href="#contacto" data-wa data-msg="Hola, vengo de su página web. Quiero hacer un pedido en Taquería El Sabores 1 Express."><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i><i></i></button>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-in" aria-label="Menú móvil">
+    <a href="#carta" style="--i:0">Carta</a>
+    <a href="#alambre" style="--i:1">Arma tu alambre</a>
+    <a href="#horarios" style="--i:2">Horarios</a>
+    <a href="#visitanos" style="--i:3">Ubicación</a>
+    <a href="#contacto" style="--i:4">Contacto</a>
+    <p class="status" data-status style="--i:5"><i class="dot" aria-hidden="true"></i><span data-status-text>Consultando horario…</span></p>
+    <a class="btn btn-wa" href="#contacto" data-wa data-msg="Hola, vengo de su página web. Quiero hacer un pedido en Taquería El Sabores 1 Express." style="--i:6"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a>
+  </nav>
+</div>
+
+<nav class="dots" id="dots" aria-label="Secciones de la página"></nav>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero-track" id="hero-track">
+    <div class="hero-sticky">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+      <div class="speed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+      <div class="hero-grid">
+        <div class="hero-copy" id="hero-copy">
+          <h1 id="h1" class="hero-title">
+            <span class="eyebrow mono">Taquería El Sabores 1 Express · Axochiapan, Morelos</span>
+            <span class="line"><span class="w" style="--i:0"><span>Los</span></span> <span class="w" style="--i:1"><span>meros</span></span> <span class="w" style="--i:2"><span>meros</span></span></span>
+            <span class="line"><span class="w" style="--i:3"><span>de</span></span> <span class="w" style="--i:4"><span>la</span></span> <span class="w acc" style="--i:5"><span>región</span><svg class="brush" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9c40-8 90-9 194-3" pathLength="1"/></svg></span><span class="express" aria-hidden="true">¡Express!</span></span>
+          </h1>
+          <p class="hero-sub hero-rise" style="--d:.55s">Pastor al trompo, alambres a tu antojo, tortas, sincronizadas y costillas que mandan. Arma tu pedido en dos toques y mándalo por WhatsApp.</p>
+          <div class="hero-cta hero-rise" style="--d:.7s">
+            <a class="btn btn-red btn-lg" href="#contacto" data-wa data-msg="Hola, vengo de su página web. Quiero hacer un pedido en Taquería El Sabores 1 Express.">¡Quiero mis tacos ahora! <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost btn-lg" href="#carta">Ver la carta completa</a>
+          </div>
+          <p class="hero-live hero-rise mono" style="--d:.85s" data-status><i class="dot" aria-hidden="true"></i><span data-status-text>Consultando horario…</span><span class="sep" aria-hidden="true">/</span><span data-hoy>Hoy: 3:00 p.m. – 12:30 a.m.</span></p>
+        </div>
+
+        <div class="scene-wrap" id="scene-wrap">
+          <div class="scene" id="scene">
+            <div class="scene-tilt">
+              <div class="scene-in">
+                <div class="s-layer" style="--z:-160px"><div class="s-glow"></div></div>
+                <div class="s-layer" style="--z:-135px"><i class="s-dia s-blue"></i></div>
+                <div class="s-layer" style="--z:-90px"><i class="s-dia s-gold"></i></div>
+                <div class="s-layer" style="--z:-45px"><i class="s-dia s-red"></i></div>
+                <div class="s-layer" style="--z:60px">
+                  <div class="s-plate"><img src="assets/logo.jpg" width="900" height="604" alt="Logo de Taquería El Sabores 1 Express: Los meros meros de la región"><i class="s-shine"></i></div>
+                </div>
+                <div class="s-layer" style="--z:30px" aria-hidden="true">
+                  <div class="orbit o1">
+                    <span class="chip" style="--x:50%;--y:0%"><span class="chip-in">Pastor · $12</span></span>
+                    <span class="chip" style="--x:93.3%;--y:75%"><span class="chip-in">Alambre · $100</span></span>
+                    <span class="chip" style="--x:6.7%;--y:75%"><span class="chip-in">Torta · $45</span></span>
+                  </div>
+                  <div class="orbit o2">
+                    <span class="chip" style="--x:93.3%;--y:25%"><span class="chip-in">Costilla · $40</span></span>
+                    <span class="chip" style="--x:50%;--y:100%"><span class="chip-in">Gringa · $50</span></span>
+                    <span class="chip" style="--x:6.7%;--y:25%"><span class="chip-in">Burger · $65</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#manifiesto" aria-label="Seguir bajando"><svg class="ico" aria-hidden="true"><use href="#i-dia"/></svg><span></span></a>
+
+      <div class="ribbons" aria-hidden="true">
+        <div class="ribbon rb-y"><div class="marq"><div class="marq-g"><span>Tacos</span><svg class="dia"><use href="#i-dia"/></svg><span>Alambres</span><svg class="dia"><use href="#i-dia"/></svg><span>Tortas</span><svg class="dia"><use href="#i-dia"/></svg><span>Sincronizadas</span><svg class="dia"><use href="#i-dia"/></svg><span>Costillas</span><svg class="dia"><use href="#i-dia"/></svg><span>Burgers</span><svg class="dia"><use href="#i-dia"/></svg></div></div></div>
+        <div class="ribbon rb-r"><div class="marq rev"><div class="marq-g"><span>Tacos</span><svg class="dia"><use href="#i-dia"/></svg><span>Alambres</span><svg class="dia"><use href="#i-dia"/></svg><span>Tortas</span><svg class="dia"><use href="#i-dia"/></svg><span>Sincronizadas</span><svg class="dia"><use href="#i-dia"/></svg><span>Costillas</span><svg class="dia"><use href="#i-dia"/></svg><span>Burgers</span><svg class="dia"><use href="#i-dia"/></svg></div></div></div>
+      </div>
+
+      <div class="portal-diamond" id="portal" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="hero-zig" aria-hidden="true"></div>
+</section>
+
+<!-- ============ MANIFIESTO ============ -->
+<section class="sec bg-crema manifiesto" id="manifiesto" aria-labelledby="man-h" data-dot="Manifiesto">
+  <div class="bunting" aria-hidden="true"></div>
+  <div class="container man-grid">
+    <div class="man-text">
+      <p class="label mono" data-reveal>/ Manifiesto</p>
+      <h2 id="man-h" data-split>No hacemos tacos de relleno.</h2>
+      <p class="lead scrub" data-scrub>Hacemos el taco que te hace volver: <mark>pastor</mark> al trompo, <mark>alambres</mark> armados a tu antojo, tortas con aguacate y jitomate, y <mark>costillas</mark> que mandan. Aquí se cena rico, se cena rápido y se cena con los tuyos.</p>
+      <a class="btn btn-red btn-lg" href="#carta" data-reveal style="--d:.1s">Estoy listo para ordenar <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="man-media" data-reveal="zoom">
+      <div class="media xl ph" data-parallax>
+        <img src="https://images.pexels.com/photos/7388095/pexels-photo-7388095.jpeg?auto=compress&cs=tinysrgb&w=1200" width="1200" height="800" loading="lazy" alt="Tres tacos al pastor con cilantro y cebolla servidos con salsa" onerror="this.style.display='none'">
+      </div>
+      <span class="tag mono" aria-hidden="true">Al pastor · desde $12</span>
+    </div>
+  </div>
+  <div class="container figs">
+    <div class="fig" data-reveal><b class="mono" data-count="12" data-pre="$">$12</b><span>taco de pastor, desde</span></div>
+    <div class="fig" data-reveal style="--d:.08s"><b class="mono" data-count="36">36</b><span>alambres en carta</span></div>
+    <div class="fig" data-reveal style="--d:.16s"><b class="mono" data-count="13">13</b><span>tortas</span></div>
+    <div class="fig" data-reveal style="--d:.24s"><b class="mono" data-count="8">8</b><span>platillos Meat Lovers con costilla</span></div>
+    <p class="fig-note mono" data-reveal>* Cifras según nuestra carta.</p>
+  </div>
+</section>
+
+<!-- ============ ESTACIONES ============ -->
+<section class="est bg-vino grid-bg" id="estaciones" aria-labelledby="est-h" data-dot="Estaciones">
+  <div class="est-track" id="est-track">
+    <div class="est-sticky">
+      <header class="est-head container">
+        <p class="label mono" data-reveal>Estaciones 01–06</p>
+        <h2 id="est-h" data-split>Seis estaciones. Un solo antojo.</h2>
+        <p class="est-sub" data-reveal>Elige por dónde empezar. Todas encienden la plancha.</p>
+      </header>
+      <div class="est-rail">
+        <div class="est-row" id="est-row" tabindex="0" aria-label="Estaciones de la carta, desliza para ver más">
+          <article class="est-card">
+            <div class="media ph"><img src="https://images.pexels.com/photos/14006131/pexels-photo-14006131.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="1200" loading="lazy" alt="Tacos al pastor con piña y cilantro" onerror="this.style.display='none'"></div>
+            <span class="idx mono">01 / 06</span>
+            <div class="est-body"><span class="price-chip mono">desde $12</span><h3>Tacos</h3><p>Pastor, campechano, chuleta, chorizo, bistec y suadero. Por pieza o por orden.</p><button class="btn btn-ghost btn-sm" type="button" data-go-tab="tacos">Ver esta carta →</button></div>
+          </article>
+          <article class="est-card">
+            <div class="media ph"><img src="https://images.pexels.com/photos/7493589/pexels-photo-7493589.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="1200" loading="lazy" alt="Carne y verduras asándose a la parrilla: cebolla, jitomate y pimiento" onerror="this.style.display='none'"></div>
+            <span class="idx mono">02 / 06</span>
+            <div class="est-body"><span class="price-chip mono">desde $100</span><h3>Alambres</h3><p>36 combinaciones o ármalo tú: 3 carnes, 4 vegetales y queso.</p><button class="btn btn-ghost btn-sm" type="button" data-go-tab="alambres">Ver esta carta →</button></div>
+          </article>
+          <article class="est-card">
+            <div class="media ph"><img src="https://images.pexels.com/photos/35020122/pexels-photo-35020122.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="1200" loading="lazy" alt="Torta mexicana con ingredientes frescos sobre un plato negro" onerror="this.style.display='none'"></div>
+            <span class="idx mono">03 / 06</span>
+            <div class="est-body"><span class="price-chip mono">desde $30</span><h3>Tortas</h3><p>Todas llevan aguacate y jitomate.</p><button class="btn btn-ghost btn-sm" type="button" data-go-tab="tortas">Ver esta carta →</button></div>
+          </article>
+          <article class="est-card">
+            <div class="media ph"><img src="https://images.pexels.com/photos/32351725/pexels-photo-32351725.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="1200" loading="lazy" alt="Quesadillas a la parrilla con salsa y guacamole" onerror="this.style.display='none'"></div>
+            <span class="idx mono">04 / 06</span>
+            <div class="est-body"><span class="price-chip mono">desde $30</span><h3>Sincronizadas y quesadillas</h3><p>Gringas, besos de ángel, queso fundido y más, en tortilla de harina.</p><button class="btn btn-ghost btn-sm" type="button" data-go-tab="sincronizadas">Ver esta carta →</button></div>
+          </article>
+          <article class="est-card">
+            <div class="media ph"><img src="https://images.pexels.com/photos/27643010/pexels-photo-27643010.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="1200" loading="lazy" alt="Costillas de res jugosas asándose sobre carbón" onerror="this.style.display='none'"></div>
+            <span class="idx mono">05 / 06</span>
+            <div class="est-body"><span class="price-chip mono">desde $40</span><h3>Meat Lovers · Costillas</h3><p>Costilla individual o platillos mixtos con costilla (aguja) de res.</p><button class="btn btn-ghost btn-sm" type="button" data-go-tab="costillas">Ver esta carta →</button></div>
+          </article>
+          <article class="est-card">
+            <div class="media ph"><img src="https://images.pexels.com/photos/15476368/pexels-photo-15476368.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="1200" loading="lazy" alt="Hamburguesa con queso, lechuga, tomate y cebolla sobre una tabla de madera" onerror="this.style.display='none'"></div>
+            <span class="idx mono">06 / 06</span>
+            <div class="est-body"><span class="price-chip mono">desde $65</span><h3>Sabores Burger</h3><p>Clásica y hawaiana, de una o doble carne.</p><button class="btn btn-ghost btn-sm" type="button" data-go-tab="hamburguesas">Ver esta carta →</button></div>
+          </article>
+        </div>
+      </div>
+      <div class="est-foot container" aria-hidden="true">
+        <div class="est-bar"><i id="est-bar"></i></div>
+        <span class="est-num mono"><b id="est-n">01</b> / 06</span>
+        <div class="est-dots" id="est-dots"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EL TROMPO ============ -->
+<section class="pastor bg-noche" id="pastor" aria-labelledby="pas-h" data-dot="El Trompo">
+  <div class="pastor-track" id="pastor-track">
+    <div class="pastor-sticky">
+      <div class="pastor-glow" aria-hidden="true"></div>
+      <div class="container pastor-grid">
+        <div class="pastor-visual" data-reveal="zoom">
+          <div class="ring" aria-hidden="true">
+            <svg viewBox="0 0 400 400" focusable="false"><defs><path id="ring-path" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/></defs><text class="mono"><textPath href="#ring-path" startOffset="0">AL PASTOR · AL TROMPO · AL PASTOR · AL TROMPO · AL PASTOR · AL TROMPO ·</textPath></text></svg>
+          </div>
+          <div class="media xl ph pastor-img"><img id="pastor-img" src="https://images.pexels.com/photos/28992999/pexels-photo-28992999.jpeg?auto=compress&cs=tinysrgb&w=1200" width="1200" height="1200" loading="lazy" alt="Trompo de carne al pastor marinada en la cocina" onerror="this.style.display='none'"></div>
+          <div class="media ph pastor-mini"><img src="https://images.pexels.com/photos/34289267/pexels-photo-34289267.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="900" loading="lazy" alt="Taquero cortando carne al pastor al aire libre" onerror="this.style.display='none'"></div>
+        </div>
+        <div class="pastor-info">
+          <p class="label mono" data-reveal>/ El Trompo</p>
+          <h2 id="pas-h" data-split>El pastor manda en esta casa.</h2>
+          <div class="psteps">
+            <i class="pline" aria-hidden="true"></i>
+            <div class="pnum mono" aria-hidden="true"><span id="pnum-col"><b>01</b><b>02</b><b>03</b></span></div>
+            <ol class="pstep-list">
+              <li class="pstep on" data-reveal><span class="sn mono">01</span><h3>Al trompo</h3><p>El trompo no se detiene: el pastor se corta al momento, con ese borde dorado y jugoso.</p></li>
+              <li class="pstep on" data-reveal style="--d:.08s"><span class="sn mono">02</span><h3>A tu taco</h3><p>Cilantro, cebolla y tu salsa favorita. Tú decides cuánto le echas.</p></li>
+              <li class="pstep on" data-reveal style="--d:.16s"><span class="sn mono">03</span><h3>A tu manera</h3><p>Por pieza desde $12, por orden $50, con queso por +$5 el taco, o por kilo para toda la mesa.</p></li>
+            </ol>
+          </div>
+          <ul class="pchips" data-reveal>
+            <li><b class="mono" data-count="12" data-pre="$">$12</b><span>pieza</span></li>
+            <li><b class="mono" data-count="50" data-pre="$">$50</b><span>orden</span></li>
+            <li><b class="mono" data-count="350" data-pre="$">$350</b><span>kilo</span></li>
+            <li><b class="mono" data-count="400" data-pre="$">$400</b><span>kilo + 2 refrescos de 2 L</span></li>
+          </ul>
+          <a class="btn btn-red btn-lg" href="#contacto" data-wa data-msg="Hola, quiero una orden de tacos al pastor en Taquería El Sabores 1 Express." data-reveal>Quiero mi orden de pastor <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARMA TU ALAMBRE ============ -->
+<section class="sec bg-papel dots-bg alambre" id="alambre" aria-labelledby="al-h" data-dot="Tu alambre">
+  <div class="container">
+    <header class="sec-head">
+      <p class="label mono" data-reveal>/ Configurador</p>
+      <h2 id="al-h" data-split>Arma tu alambre a tu manera.</h2>
+      <p class="lead" data-reveal>3 carnes, 4 vegetales y queso al final. Completo $120 o medio $80. Míralo caer en la plancha antes de pedirlo.</p>
+    </header>
+    <div class="al-grid">
+      <div class="al-plancha" data-reveal="spin">
+        <div class="plancha" id="plancha">
+          <div class="p-glow" aria-hidden="true"></div>
+          <svg class="pan" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <rect x="330" y="188" width="66" height="24" rx="12" fill="#17171c"/>
+            <circle cx="190" cy="200" r="168" fill="#17171c"/>
+            <circle cx="190" cy="200" r="168" fill="none" stroke="#E9B44C" stroke-width="6"/>
+            <circle cx="190" cy="200" r="150" fill="#25252c"/>
+            <circle cx="190" cy="200" r="150" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+            <circle cx="390" cy="200" r="5" fill="#E9B44C"/>
+          </svg>
+          <div class="steam" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="layer" id="layer"></div>
+          <div class="melt" aria-hidden="true"></div>
+          <div class="flash" aria-hidden="true"></div>
+        </div>
+        <p class="pan-count mono" aria-hidden="true"><span id="cnt-c">0/3</span> carnes · <span id="cnt-v">0/4</span> vegetales</p>
+      </div>
+      <div class="al-ctrl">
+        <fieldset class="step" data-reveal>
+          <legend><span class="mono">01</span> Elige 3 carnes <b class="cnt mono" id="lbl-c">0/3</b></legend>
+          <div class="chips" id="chips-c"></div>
+        </fieldset>
+        <fieldset class="step" data-reveal style="--d:.06s">
+          <legend><span class="mono">02</span> Elige 4 vegetales <b class="cnt mono" id="lbl-v">0/4</b></legend>
+          <div class="chips" id="chips-v"></div>
+        </fieldset>
+        <fieldset class="step" data-reveal style="--d:.12s">
+          <legend><span class="mono">03</span> Tamaño</legend>
+          <div class="seg" role="radiogroup" aria-label="Tamaño del alambre">
+            <button type="button" role="radio" aria-checked="true" data-size="completo">Completo $120</button>
+            <button type="button" role="radio" aria-checked="false" data-size="medio">Medio $80</button>
+          </div>
+        </fieldset>
+        <div class="al-price" data-reveal>
+          <span class="mono">Tu alambre</span><b class="mono" id="al-price">$120</b>
+          <button class="btn btn-sm btn-dark" type="button" id="al-shuffle"><span aria-hidden="true">🎲</span> Sorpréndeme</button>
+        </div>
+        <p class="al-help" id="al-help" role="status" aria-live="polite">Te faltan 3 carnes y 4 vegetales</p>
+        <div class="al-cta" data-reveal>
+          <button class="btn btn-red btn-lg" type="button" id="al-add" disabled>¡Así lo quiero! Añadir a mi pedido</button>
+          <button class="btn btn-wa btn-lg" type="button" id="al-wa" disabled><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Pedir mi alambre por WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARTA ============ -->
+<section class="sec bg-crema carta" id="carta" aria-labelledby="carta-h" data-dot="Carta">
+  <div class="container">
+    <header class="sec-head">
+      <p class="label mono" data-reveal>/ Carta · Comanda</p>
+      <h2 id="carta-h" data-split>La carta completa</h2>
+      <p class="lead" data-reveal>Toca el + y arma tu pedido. Te lo mandamos listo para WhatsApp.</p>
+      <div class="toolbar" data-reveal>
+        <label class="search"><span class="sr-only">Buscar en la carta</span>
+          <input type="search" id="q" placeholder="Busca tu antojo (pastor, piña, costilla…)" autocomplete="off" enterkeyhint="search">
+          <button type="button" id="q-clear" class="q-clear" aria-label="Limpiar búsqueda" hidden><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+        </label>
+        <button class="btn btn-ghost-dark" type="button" id="open-viewer">Ver carta impresa</button>
+      </div>
+    </header>
+
+    <div class="carta-layout">
+      <div class="carta-main">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Categorías de la carta"></div>
+        <div class="carta-list" id="carta-list" aria-live="polite"></div>
+        <noscript><p class="nojs">Para armar tu pedido necesitas activar JavaScript. Mientras tanto, mira nuestra carta impresa: <a href="assets/img/carta-1.jpg">tacos</a>, <a href="assets/img/carta-2.jpg">alambres y hamburguesas</a>, <a href="assets/img/carta-3.jpg">tortas, sincronizadas y Meat Lovers</a>.</p></noscript>
+        <p class="empty" id="no-results" hidden>Sin resultados. <button type="button" class="link" id="no-clear">Limpiar búsqueda</button></p>
+        <p class="carta-foot mono">Precios de la carta del local. Te confirmamos tu pedido por WhatsApp.</p>
+      </div>
+
+      <div class="cart-backdrop" id="cart-backdrop"></div>
+      <aside class="cart" id="cart" aria-label="Mi pedido">
+        <div class="cart-frame"><div class="cart-in">
+          <div class="cart-head"><h3>Mi pedido <span class="cart-count mono" id="cart-count">0</span></h3><button class="icon-btn cart-close" type="button" id="cart-close" aria-label="Cerrar mi pedido"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+          <div class="cart-empty" id="cart-empty"><p>Tu pedido está vacío. Lo bueno empieza con un taco.</p><button type="button" class="btn btn-red btn-sm" id="cart-start">Empezar mi pedido</button></div>
+          <ul class="cart-lines" id="cart-lines"></ul>
+          <dl class="cart-total" id="cart-total" hidden><div><dt>Subtotal</dt><dd class="mono" id="ct-sub">$0</dd></div><div class="big"><dt>Total aproximado</dt><dd class="mono" id="ct-total">$0</dd></div></dl>
+          <label class="field-sm" for="cart-name">Tu nombre (opcional)<input type="text" id="cart-name" autocomplete="given-name" maxlength="40"></label>
+          <button class="btn btn-wa btn-lg" type="button" id="cart-send" disabled><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Enviar mi pedido por WhatsApp</button>
+          <button class="link cart-clear" type="button" id="cart-clear" hidden>Vaciar</button>
+          <p class="cart-note">Total aproximado. Te confirmamos tu pedido por WhatsApp.</p>
+        </div></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMBOS ============ -->
+<section class="sec bg-amarillo combos" id="combos" aria-labelledby="com-h" data-dot="Para compartir">
+  <div class="container">
+    <header class="sec-head">
+      <p class="label mono" data-reveal>/ Para la mesa</p>
+      <h2 id="com-h" data-split>Para compartir (o no)</h2>
+    </header>
+    <div class="bento">
+      <article class="tile t-a" data-reveal>
+        <div class="tile-in media">
+          <div class="tile-bg ph"><img src="https://images.pexels.com/photos/24425997/pexels-photo-24425997.jpeg?auto=compress&cs=tinysrgb&w=900" width="900" height="900" loading="lazy" alt="Puesto de tacos al pastor de noche" onerror="this.style.display='none'"></div>
+          <i class="spin-border" aria-hidden="true"></i>
+          <div class="tile-body"><b class="big mono">$350</b><h3>Pastor por kilo</h3><p>Para toda la mesa. Con 2 refrescos de 2 litros, $400.</p><button class="btn btn-yellow" type="button" data-add-name="Pastor por kilo">Lo quiero para la mesa</button></div>
+        </div>
+      </article>
+      <article class="tile t-b" data-reveal style="--d:.06s">
+        <div class="tile-in media"><div class="tile-body"><b class="big mono">$90</b><h3>Tacos de bistec con costilla</h3><p>Bistec de res para 5 tacos y una costilla entera.</p><button class="btn btn-yellow btn-sm" type="button" data-add-name="Tacos de bistec con costilla">Agregar a mi pedido</button></div></div>
+      </article>
+      <article class="tile t-c" data-reveal style="--d:.12s">
+        <div class="tile-in media"><div class="tile-body"><b class="big mono">$70 / $75</b><h3>Medio alambre</h3><p>Mismo sabor, tamaño a tu medida.</p><a class="btn btn-yellow btn-sm" href="#carta" data-go-tab="alambres">Ver los alambres</a></div></div>
+      </article>
+      <article class="tile t-d" data-reveal style="--d:.18s">
+        <div class="tile-in media"><div class="tile-body"><b class="big mono">+$5</b><h3>Queso en tus tacos</h3><p>Por taco. Porque se puede.</p><a class="btn btn-dark btn-sm" href="#contacto" data-wa data-msg="Hola, quiero mis tacos con queso en Taquería El Sabores 1 Express.">Con queso, por favor</a></div></div>
+      </article>
+      <article class="tile t-e" data-reveal style="--d:.24s">
+        <div class="tile-in media"><div class="tile-body"><b class="big mono">$120</b><h3>Tu alambre a la carte</h3><p>3 carnes, 4 vegetales y queso.</p><a class="btn btn-yellow btn-sm" href="#alambre">Armarlo ahora</a></div></div>
+      </article>
+      <article class="tile t-f" data-reveal style="--d:.3s">
+        <div class="tile-in media"><div class="tile-body"><b class="big mono">$65</b><h3>Sabores Burger</h3><p>Clásica y hawaiana, una o doble carne. Desde $65.</p><a class="btn btn-yellow btn-sm" href="#carta" data-go-tab="hamburguesas">Ver las burgers</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACHADA ============ -->
+<section class="fachada bg-noche" id="visitanos" aria-labelledby="fa-h" data-dot="Ubicación">
+  <div class="fachada-track" id="fachada-track">
+    <div class="fachada-sticky">
+      <div class="frame" id="frame">
+        <img id="frame-img" src="assets/img/fachada.jpg" width="1150" height="518" loading="lazy" alt="Fachada de Taquería El Sabores 1 Express con su comedor y mesas">
+        <div class="vig" aria-hidden="true"></div>
+        <svg class="radar-pin" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle class="rd r1" cx="60" cy="60" r="20"/><circle class="rd r2" cx="60" cy="60" r="20"/><circle class="rd r3" cx="60" cy="60" r="20"/><use href="#i-pin" x="44" y="38" width="32" height="32" style="color:#E11D2A"/></svg>
+      </div>
+      <p class="outline-big" id="outline-fachada" aria-hidden="true" data-fill>Estamos aquí</p>
+      <div class="fa-card" id="fa-card">
+        <h2 id="fa-h">Ven por tu antojo</h2>
+        <address>Av. Independencia 102<br>Col. del Carmen<br>Entre Materiales Flores y la nueva 3B<br>Axochiapan, Morelos</address>
+        <div class="fa-cta">
+          <a class="btn btn-red" href="https://www.google.com/maps?q=18.4971193,-98.7507641" target="_blank" rel="noopener">Cómo llegar <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button class="btn btn-ghost" type="button" id="copy-dir">Copiar dirección</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container map-wrap" data-reveal>
+    <div class="ticket">
+      <iframe loading="lazy" title="Mapa de Taquería El Sabores 1 Express" src="https://maps.google.com/maps?q=18.4971193,-98.7507641&z=17&output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HORARIOS ============ -->
+<section class="sec bg-azul grid-bg horarios" id="horarios" aria-labelledby="ho-h" data-dot="Horarios">
+  <div class="radar-sweep" aria-hidden="true"></div>
+  <div class="container">
+    <header class="sec-head">
+      <p class="label mono" data-reveal>/ Horarios · 24 h</p>
+      <h2 id="ho-h" data-split>Abrimos cuando el antojo aprieta.</h2>
+    </header>
+    <div class="ho-grid">
+      <div class="clocks" data-reveal>
+        <figure class="clock-card" data-group="lj"><div class="clock" data-start="15" data-end="24.5" data-color="#E9B44C"></div><figcaption><b class="mono">LUN–JUE</b><span class="mono">3:00 p.m. – 12:30 a.m.</span></figcaption></figure>
+        <figure class="clock-card" data-group="sd"><div class="clock" data-start="8" data-end="25" data-color="#FFD21F"></div><figcaption><b class="mono">SÁB–DOM</b><span class="mono">8:00 a.m. – 1:00 a.m.</span></figcaption></figure>
+      </div>
+      <div class="ho-list" data-reveal style="--d:.1s">
+        <p class="status big" data-status><i class="dot" aria-hidden="true"></i><span data-status-text>Consultando horario…</span></p>
+        <ul>
+          <li><span>Lunes a jueves</span><b class="mono">3:00 p.m. – 12:30 a.m.</b></li>
+          <li><span>Viernes</span><a class="mono" href="#contacto" data-wa data-msg="Hola, ¿a qué hora abren los viernes? Gracias.">Confírmalo por WhatsApp</a></li>
+          <li><span>Sábados y domingos</span><b class="mono">8:00 a.m. – 1:00 a.m.</b></li>
+        </ul>
+        <div class="ho-cta">
+          <a class="btn btn-yellow btn-lg" href="https://www.google.com/maps?q=18.4971193,-98.7507641" target="_blank" rel="noopener">Voy para allá <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost btn-lg" href="#contacto" data-wa data-msg="Hola, voy para la taquería. ¿Me confirman si ya están abiertos?">Avísales que voy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO PEDIR ============ -->
+<section class="sec bg-crema pedir" id="como-pedir" aria-labelledby="pe-h" data-dot="Cómo pedir">
+  <div class="container">
+    <header class="sec-head">
+      <p class="label mono" data-reveal>/ Tres pasos</p>
+      <h2 id="pe-h" data-split>Pedir es tan fácil como dar un taco.</h2>
+    </header>
+    <div class="timeline" id="timeline">
+      <svg class="tl-line tl-h" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path class="tl-bg" d="M0 5H100"/><path class="tl-fill" d="M0 5H100" pathLength="1"/></svg>
+      <svg class="tl-line tl-v" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path class="tl-bg" d="M5 0V100"/><path class="tl-fill" d="M5 0V100" pathLength="1"/></svg>
+      <ol class="tl-steps">
+        <li class="tl-step" data-reveal><span class="node mono">01</span><h3>Elige tu antojo</h3><p>Recorre la carta o arma tu alambre.</p></li>
+        <li class="tl-step" data-reveal style="--d:.12s"><span class="node mono">02</span><svg class="express-ico" viewBox="0 0 60 24" aria-hidden="true"><path d="M2 5h38M10 12h44M2 19h32"/></svg><h3>Mándalo por WhatsApp</h3><p>El mensaje sale armado: tú solo das enviar.</p></li>
+        <li class="tl-step" data-reveal style="--d:.24s"><span class="node mono">03</span><h3>Confirmamos contigo</h3><p>Te confirmamos tu pedido por WhatsApp y a disfrutar.</p></li>
+      </ol>
+    </div>
+    <div class="pedir-cta" data-reveal><a class="btn btn-red btn-lg" href="#carta">Empezar mi pedido <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec bg-vino faq" id="faq" aria-labelledby="faq-h" data-dot="Preguntas">
+  <div class="container faq-grid">
+    <div class="faq-head">
+      <span class="plate" aria-hidden="true"><img src="assets/logo.jpg" width="900" height="604" alt="" loading="lazy"></span>
+      <p class="label mono" data-reveal>/ Preguntas rápidas</p>
+      <h2 id="faq-h" data-split>¿Algo antes de venir?</h2>
+    </div>
+    <div class="faq-list">
+      <details data-reveal><summary><span>¿Cuál es su horario?</span><i class="plus" aria-hidden="true"></i></summary><div class="ans"><div><p>De lunes a jueves de 3:00 p.m. a 12:30 a.m. y sábados y domingos de 8:00 a.m. a 1:00 a.m. Los viernes confírmalo por WhatsApp.</p></div></div></details>
+      <details data-reveal style="--d:.04s"><summary><span>¿Dónde están?</span><i class="plus" aria-hidden="true"></i></summary><div class="ans"><div><p>En Av. Independencia 102, Col. del Carmen, entre Materiales Flores y la nueva 3B, en Axochiapan, Morelos.</p></div></div></details>
+      <details data-reveal style="--d:.08s"><summary><span>¿Puedo armar mi alambre?</span><i class="plus" aria-hidden="true"></i></summary><div class="ans"><div><p>Sí. Elige 3 carnes y 4 vegetales y lo terminamos con queso: $120 completo o $80 medio alambre. Usa el configurador de esta página.</p></div></div></details>
+      <details data-reveal style="--d:.12s"><summary><span>¿Cuánto cuesta el taco?</span><i class="plus" aria-hidden="true"></i></summary><div class="ans"><div><p>El taco de pastor cuesta $12; campechano, chuleta y chorizo $13; bistec y suadero $15. Si quieres queso, son $5 más por taco.</p></div></div></details>
+      <details data-reveal style="--d:.16s"><summary><span>¿Tienen hamburguesas?</span><i class="plus" aria-hidden="true"></i></summary><div class="ans"><div><p>Sí, Sabores Burger: clásica $65 con una carne y $85 doble; hawaiana $80 con una carne y $100 doble.</p></div></div></details>
+      <details data-reveal style="--d:.2s"><summary><span>¿Cómo hago mi pedido?</span><i class="plus" aria-hidden="true"></i></summary><div class="ans"><div><p>Arma tu pedido en la carta de esta página y envíalo por WhatsApp; el mensaje sale listo, tú solo das enviar.</p></div></div></details>
+      <details data-reveal style="--d:.24s"><summary><span>¿Hacen entregas a domicilio?</span><i class="plus" aria-hidden="true"></i></summary><div class="ans"><div><p>Escríbenos por WhatsApp y te confirmamos cómo coordinar tu pedido.</p></div></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="contacto" id="contacto" aria-labelledby="ct-h" data-dot="Contacto">
+  <div class="ct-bg ph" aria-hidden="true"><img src="https://images.pexels.com/photos/24425997/pexels-photo-24425997.jpeg?auto=compress&cs=tinysrgb&w=1200" width="1200" height="800" loading="lazy" alt="" onerror="this.style.display='none'"></div>
+  <div class="ct-top">
+    <p class="outline-big ct-outline" aria-hidden="true" data-fill>¿Ya tienes hambre?</p>
+    <div class="ct-marq" aria-hidden="true"><div class="marq"><div class="marq-g"><span>Pide ya</span><svg class="dia"><use href="#i-dia"/></svg><span>Antójate</span><svg class="dia"><use href="#i-dia"/></svg><span>Los meros meros</span><svg class="dia"><use href="#i-dia"/></svg><span>Express</span><svg class="dia"><use href="#i-dia"/></svg></div></div></div>
+  </div>
+  <div class="container ct-grid">
+    <div class="ct-info">
+      <h2 id="ct-h" data-split>Tu mesa ya casi está lista.</h2>
+      <p class="lead" data-reveal>Escríbenos y empezamos tu pedido</p>
+      <ul class="ct-data" data-reveal>
+        <li><span class="mono">Dirección</span>Av. Independencia 102, Col. del Carmen, entre Materiales Flores y la nueva 3B · Axochiapan, Morelos</li>
+        <li><span class="mono">Horarios</span>Lun–jue 3:00 p.m.–12:30 a.m. · Sáb y dom 8:00 a.m.–1:00 a.m. · Viernes: confírmalo por WhatsApp</li>
+        <li><span class="mono">WhatsApp</span><a href="tel:+522212699710">+52 221 269 9710</a></li>
+      </ul>
+      <div class="ct-cta" data-reveal>
+        <a class="btn btn-yellow btn-lg" href="#contacto" data-wa data-msg="Hola, vengo de su página web. Quiero hacer un pedido en Taquería El Sabores 1 Express.">Estoy listo, ¡pido ya! <svg class="ico arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-lg" href="https://www.google.com/maps?q=18.4971193,-98.7507641" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+    </div>
+    <div class="ct-form-wrap" data-reveal style="--d:.1s">
+      <div class="ct-card media">
+        <form id="form" novalidate>
+          <h3>Mándanos tu mensaje</h3>
+          <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="given-name" required maxlength="60"><small class="err" id="e-nombre" role="alert"></small></div>
+          <div class="field"><label for="f-motivo">¿Qué se te antoja?</label>
+            <select id="f-motivo" name="motivo" required><option value="">Elige una opción</option><option>Quiero hacer un pedido</option><option>Quiero saber el horario</option><option>Tengo una duda</option></select><small class="err" id="e-motivo" role="alert"></small></div>
+          <div class="field"><label for="f-n">¿Cuántos son? <span class="opt">(opcional)</span></label><input id="f-n" name="n" type="number" inputmode="numeric" min="1" max="99"></div>
+          <div class="field"><label for="f-msg">Cuéntanos</label><textarea id="f-msg" name="msg" rows="4" maxlength="500"></textarea></div>
+          <button class="btn btn-wa btn-lg" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Enviar mi mensaje por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="bunting bunting-foot" aria-hidden="true"></div>
+  <p class="foot-word" aria-hidden="true" id="foot-word">Sabores 1 Express</p>
+  <div class="container foot-grid">
+    <div class="foot-brand"><span class="plate"><img src="assets/logo.jpg" width="900" height="604" alt="Logo Taquería El Sabores 1 Express" loading="lazy"></span><p>Los meros meros de la región.</p><span class="script">¡Te esperamos!</span></div>
+    <nav aria-label="Pie de página"><b class="mono">Secciones</b><a href="#carta">Carta</a><a href="#alambre">Arma tu alambre</a><a href="#horarios">Horarios</a><a href="#visitanos">Ubicación</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></nav>
+    <div><b class="mono">Visítanos</b><p>Av. Independencia 102, Col. del Carmen, entre Materiales Flores y la nueva 3B. Axochiapan, Morelos.</p><a class="link-y" href="https://www.google.com/maps?q=18.4971193,-98.7507641" target="_blank" rel="noopener">Cómo llegar →</a></div>
+    <div><b class="mono">Horarios</b><p>Lun–jue 3:00 p.m.–12:30 a.m.<br>Sáb y dom 8:00 a.m.–1:00 a.m.<br>Viernes: confírmalo por WhatsApp</p><a class="link-y" href="tel:+522212699710">+52 221 269 9710</a></div>
+  </div>
+  <div class="container foot-legal"><p>Precios sujetos a cambio sin previo aviso.</p><p>© 2026 Taquería El Sabores 1 Express. Todos los derechos reservados.</p></div>
+</footer>
+
+<!-- Barra Mi pedido (móvil) -->
+<button class="cartbar" id="cartbar" type="button" aria-controls="cart" aria-label="Ver mi pedido" hidden><svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg><span>Mi pedido</span><b class="mono" id="cb-n">0</b><b class="mono" id="cb-t">$0</b><span class="cb-ver">Ver</span></button>
+
+<!-- Botón flotante WhatsApp -->
+<a class="wa-float" id="wa-float" href="#contacto" data-wa data-msg="Hola, vengo de su página web. Quiero hacer un pedido en Taquería El Sabores 1 Express." aria-label="Pedir por WhatsApp"><i class="ring r1" aria-hidden="true"></i><i class="ring r2" aria-hidden="true"></i><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-bubble" id="wa-bubble">¿Se te antoja? Pide por WhatsApp</span></a>
+
+<!-- Visor de carta impresa -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Carta impresa" hidden>
+  <div class="vw-top"><b class="mono" id="vw-count">1 / 3</b><button class="icon-btn" type="button" id="vw-close" aria-label="Cerrar visor"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <button class="vw-nav vw-prev" type="button" id="vw-prev" aria-label="Carta anterior"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
+  <div class="vw-stage" id="vw-stage"><img id="vw-img" src="assets/img/carta-1.jpg" alt="Carta impresa de Taquería El Sabores 1 Express" loading="lazy"></div>
+  <button class="vw-nav vw-next" type="button" id="vw-next" aria-label="Carta siguiente"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
